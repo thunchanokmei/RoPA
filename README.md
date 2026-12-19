@@ -30,12 +30,3 @@ RaPO addresses this challenge by providing a centralized platform for documentin
 3. Processing information is organized within a centralized system.
 4. Authorized personnel review and manage submitted records.
 5. Records can be maintained and updated to support organizational data governance.
-
-## Technology Stack
-
-| Category | Technology |
-| --- | --- |
-| Frontend | Next.js, React, TypeScript |
-| Backend | Node.js, Express.js |
-| Database & Backend Services | Supabase, PostgreSQL |
-| API | REST API |
